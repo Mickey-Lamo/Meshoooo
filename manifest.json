@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Meesho Jewelry Autofiller",
+  "version": "1.0",
+  "description": "Autofill Meesho product listing for jewelry.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://supplier.meesho.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://supplier.meesho.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
